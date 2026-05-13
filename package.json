@@ -1,0 +1,15 @@
+{
+    "name": "pi-train-yard",
+    "version": "1.0.0",
+    "description": "Animated train widget extension + train-yard dark theme for pi",
+    "keywords": ["pi-package"],
+    "license": "MIT",
+    "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+    },
+    "pi": {
+    "extensions": ["./extensions"],
+    "themes": ["./themes"]
+    }
+}
