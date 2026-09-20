@@ -229,8 +229,8 @@ export default function (pi: ExtensionAPI) {
 
 						const trainRoof: Seg[] = [{ start: TRAIN_X, text: roof, color: "warning" }];
 						const trainBody: Seg[] = [{ start: TRAIN_X, text: body, color: "warning" }];
-						const pantCat:   Seg[] = pcs.map(pc => ({ start: pc,     text: "/", color: "accent" }));
-						const pantRoof:  Seg[] = pcs.map(pc => ({ start: pc - 1, text: "/", color: "accent" }));
+						const pantCat:   Seg[] = pcs.map(pc => ({ start: pc,     text: "\\", color: "accent" }));
+						const pantRoof:  Seg[] = pcs.map(pc => ({ start: pc,     text: "/",  color: "accent" }));
 
 						const sx = stationScreenX;
 						const stationCat: Seg[] = [{ start: sx, text: STATION_CAT, color: "success" }];
