@@ -1,4 +1,4 @@
-# train-yard-pi
+# pi-train-yard
 
 An animated train widget + matching dark theme for [pi coding
 agent](https://pi.dev).
@@ -13,7 +13,7 @@ double-unit TGV mode and rain effects.
 ## Install
 
 ```bash
-pi install git:github.com/YOUR_USERNAME/train-yard-pi
+pi install git:github.com/maximekuntz/pi-train-yard
 ```
 
 ## Commands
